@@ -109,6 +109,7 @@
                 </div>
 
             @endforeach
+            {{ $chirps->links() }}
 
         </div>
 
