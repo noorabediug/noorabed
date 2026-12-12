@@ -1,0 +1,4 @@
+Time: 00:00.886, Memory: 44.50 MB
+
+OK, but there were issues!
+Tests: 30, Assertions: 92, Deprecations: 59.
